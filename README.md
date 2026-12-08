@@ -4,7 +4,7 @@ An interactive work week planner for discussing how time is split between delive
 product work, maintenance, meetings, and other responsibilities. Includes presets for
 different roles and a configurable Product Engineer default.
 
-[Open the planner](https://oliverculleydelange.github.io/workday-planner/)
+[Open the planner](https://oliverdelange.co.uk/workday-planner/)
 
 - Drag blocks to move them, or drag either end to resize in 10-minute steps.
 - Cmd-drag (Ctrl-drag on Windows/Linux) to duplicate a block.
@@ -49,7 +49,7 @@ Link to the planner, or embed it in a page:
 
 ```html
 <iframe
-  src="https://oliverculleydelange.github.io/workday-planner/"
+  src="https://oliverdelange.co.uk/workday-planner/"
   title="Workday planner"
   style="width: 100%; height: 900px; border: 0;"
   allow="clipboard-write"
