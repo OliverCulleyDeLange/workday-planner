@@ -1,0 +1,312 @@
+{
+  "v": 5,
+  "name": "Product Engineer",
+  "presetId": "product-engineer",
+  "modified": false,
+  "start": 540,
+  "end": 1050,
+  "lunchStart": 750,
+  "lunch": 30,
+  "shared": [
+    {
+      "id": "feature",
+      "name": "Feature delivery",
+      "share": 52.63157894736842,
+      "color": "#7a65ce"
+    },
+    {
+      "id": "product",
+      "name": "Product work",
+      "share": 22.807017543859647,
+      "color": "#388bb1"
+    },
+    {
+      "id": "internal",
+      "name": "Internal Software Work",
+      "share": 24.561403508771928,
+      "color": "#bd8940"
+    }
+  ],
+  "fixed": [
+    {
+      "id": "bug",
+      "name": "Bug fixing",
+      "minutes": 120,
+      "color": "#d58066",
+      "slots": [
+        [
+          1,
+          780
+        ],
+        [
+          2,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "ci",
+      "name": "CI maintenance",
+      "minutes": 60,
+      "color": "#bd963c",
+      "slots": [
+        [
+          1,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "admin",
+      "name": "Admin",
+      "minutes": 60,
+      "color": "#5b9d8a",
+      "slots": [
+        [
+          0,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "hiring",
+      "name": "Hiring & interviews",
+      "minutes": 60,
+      "color": "#b36e9a",
+      "slots": [
+        [
+          0,
+          600
+        ]
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "id": "standup",
+      "name": "Stand-up",
+      "day": 0,
+      "time": 960,
+      "duration": 30,
+      "cadence": "daily",
+      "color": "#6799ca",
+      "dailyTimes": [
+        960,
+        960,
+        960,
+        960,
+        960
+      ]
+    },
+    {
+      "id": "one",
+      "name": "1-to-1s",
+      "day": 0,
+      "time": 780,
+      "duration": 60,
+      "cadence": "weekly",
+      "color": "#b778a2"
+    },
+    {
+      "id": "refine",
+      "name": "Refinement",
+      "day": 0,
+      "time": 900,
+      "duration": 60,
+      "cadence": "weekly",
+      "color": "#748db4"
+    },
+    {
+      "id": "retro",
+      "name": "Retro",
+      "day": 0,
+      "time": 840,
+      "duration": 60,
+      "cadence": "weekly",
+      "color": "#a080bf"
+    },
+    {
+      "id": "allhands",
+      "name": "All hands",
+      "day": 0,
+      "time": 990,
+      "duration": 60,
+      "cadence": "weekly",
+      "color": "#8894a6"
+    }
+  ],
+  "manual": [
+    [
+      {
+        "id": "admin",
+        "uid": "b_3413566452886261902",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "hiring",
+        "uid": "b_4335837654089384737",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "product",
+        "uid": "b_16005441232442877955",
+        "start": 660,
+        "end": 750
+      },
+      {
+        "id": "one",
+        "uid": "b_38162443241978247331",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "retro",
+        "uid": "b_12623199983463939557",
+        "start": 840,
+        "end": 900
+      },
+      {
+        "id": "refine",
+        "uid": "b_12744267702652592432",
+        "start": 900,
+        "end": 960
+      },
+      {
+        "id": "standup",
+        "uid": "b_858102234290907293",
+        "start": 960,
+        "end": 990
+      },
+      {
+        "id": "allhands",
+        "uid": "b_2199213221211834121",
+        "start": 990,
+        "end": 1050
+      }
+    ],
+    [
+      {
+        "id": "ci",
+        "uid": "b_3056468280451791323",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "product",
+        "uid": "b_1609457622117311998",
+        "start": 600,
+        "end": 750
+      },
+      {
+        "id": "bug",
+        "uid": "b_2413536174241111718",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "internal",
+        "uid": "b_29368987571630444897",
+        "start": 840,
+        "end": 960
+      },
+      {
+        "id": "standup",
+        "uid": "b_223170986481735361",
+        "start": 960,
+        "end": 990
+      },
+      {
+        "id": "internal",
+        "uid": "b_29842076983483581403",
+        "start": 990,
+        "end": 1050
+      }
+    ],
+    [
+      {
+        "id": "bug",
+        "uid": "b_6897496012214151885",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "product",
+        "uid": "b_31267187864059650594",
+        "start": 600,
+        "end": 750
+      },
+      {
+        "id": "internal",
+        "uid": "b_8283461432119251021",
+        "start": 780,
+        "end": 960
+      },
+      {
+        "id": "standup",
+        "uid": "b_22134856911239250730",
+        "start": 960,
+        "end": 990
+      },
+      {
+        "id": "internal",
+        "uid": "b_6310005193992592581",
+        "start": 990,
+        "end": 1050
+      }
+    ],
+    [
+      {
+        "id": "feature",
+        "uid": "b_19461778863642424540",
+        "start": 540,
+        "end": 750
+      },
+      {
+        "id": "feature",
+        "uid": "b_26954565303850026512",
+        "start": 780,
+        "end": 960
+      },
+      {
+        "id": "standup",
+        "uid": "b_12846911751344756138",
+        "start": 960,
+        "end": 990
+      },
+      {
+        "id": "feature",
+        "uid": "b_37923715793230784566",
+        "start": 990,
+        "end": 1050
+      }
+    ],
+    [
+      {
+        "id": "feature",
+        "uid": "b_29339395431954139431",
+        "start": 540,
+        "end": 750
+      },
+      {
+        "id": "feature",
+        "uid": "b_1762346444436256492",
+        "start": 780,
+        "end": 960
+      },
+      {
+        "id": "standup",
+        "uid": "b_35156053143096235676",
+        "start": 960,
+        "end": 990
+      },
+      {
+        "id": "feature",
+        "uid": "b_38223858683746572626",
+        "start": 990,
+        "end": 1050
+      }
+    ]
+  ]
+}
